@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">SoE Keep</string>
+
+    <string name="login">Log In</string>
+    <string name="signup">Sign Up</string>
+    <string name="admin_login">Admin Log In</string>
+    <string name="administrator">Administrator</string>
+    <string name="welcome">Welcome!</string>
+    <string name="scan_item">Scan Item Serial Number</string>
+    <string name="addItemGroup">Add Item Group</string>
+    <string name="logout">Log Out</string>
+    <string name="view_reports">View Reports</string>
+    <string name="scan_serialnumberheader">Scan Serial Number</string>
+    <string name="scan_serialnumber">Scan Item Serial Number</string>
+    <string name="returnItem">Return Items</string>
+    <string name="borrowItem">Borrow Items</string>
+    <string name="setItemDetails">Set Item Details</string>
+    <string name="sample">Sample Text</string>
+    <string name="sampleNum">19</string>
+    <string name="labelDelete">Delete Item</string>
+    <string name="labelItemGroup">Item Group Name</string>
+    <string name="labelChangeImg">Change Image</string>
+    <string name="labelGrpQuantity">Group Quantity</string>
+    <string name="labelEqpCode">Equipment Code</string>
+    <string name="labelEqpName">Equipment Name</string>
+    <string name="saveDetails">Save Details</string>
+    <string name="labelRemarks">Remarks</string>
+    <string name="labelItemCategory">Item Category</string>
+    <string name="labelItemCondition">Item Condition</string>
+    <string name="labelCurrentQuantity">Current Quantity:</string>
+    <string name="labelInventoryReports">Inventory Reports</string>
+    <string name="reportOnBorrowedItems">Report on Borrowed Items</string>
+    <string name="reportonDamagedItems">Report on Damaged Items</string>
+    <string name="reportonTransactionTrail">Transaction Trail</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="user">Back to User</string>
+    <string name="returned">Returned</string>
+    <string name="approved">Approved</string>
+    <string name="requested">Requested</string>
+    <string name="transactionDetails">Transaction Details</string>
+    <string name="addItem">This item is not in the inventory system. Add new item.</string>
+    <string name="editItem">This item is in the inventory system. Edit item.</string>
+    <string name="lblItemCode">Item Code</string>
+    <string name="lblItemName">Item Name</string>
+    <string name="lblItemDescription">Item Description</string>
+    <string name="save">Save</string>
+    <string name="lblItemQuantity">Item Quantity</string>
+
+    //For display in add or edit item group
+    <string name="addItemGrp">Add Item Group</string>
+    <string name="editItemGrp">Edit Item Group</string>
+    <string name="addItemDesc">This item group is not in the inventory system. Add new item group.</string>
+    <string name="editItemDesc">This item group is in the inventory system. Edit item group.</string>
+
+
+    //Spinner Item Category
+    <string-array name="ItemCategory">
+        <item>Item Category</item>
+        <item>Small Equipment</item>
+        <item>Large Equipment</item>
+    </string-array>
+
+    //Spinner Item Condition
+    <string-array name="ItemCondition">
+        <item>Item Condition</item>
+        <item>No Damage</item>
+        <item>Minor Damage</item>
+        <item>Major Damage</item>
+        <item>Lost</item>
+    </string-array>
+
+</resources>

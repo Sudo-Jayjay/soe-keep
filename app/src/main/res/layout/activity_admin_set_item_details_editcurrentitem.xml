@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/soekeep_blue"
+    tools:context=".SetItemDetailsForEditItem">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txtSetItemDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:layout_marginBottom="780dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/setItemDetails"
+                android:textAlignment="center"
+                android:textColor="@color/soekeep_headerText"
+                android:textSize="35sp"
+                app:layout_constraintBottom_toBottomOf="@+id/layout1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.050" />
+
+            <TextView
+                android:id="@+id/txtEditSerialNumber"
+                android:layout_width="348dp"
+                android:layout_height="29dp"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/sample"
+                android:textColor="@color/soekeep_buttons"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.491"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtSetItemDetails" />
+
+            <TextView
+                android:id="@+id/txtItemStatus"
+                android:layout_width="350dp"
+                android:layout_height="45dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/editItem"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtEditSerialNumber" />
+
+            <ImageView
+                android:id="@+id/imgBGLogo5"
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                android:layout_marginStart="200dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="800dp"
+                android:alpha="0.3"
+                android:src="@drawable/gold_logo"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.07" />
+
+            <ImageView
+                android:id="@+id/imageViewEdit"
+                android:layout_width="350dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtItemStatus"
+                app:srcCompat="@android:drawable/gallery_thumb" />
+
+            <Button
+                android:id="@+id/btnChangeImg"
+                android:layout_marginTop="17dp"
+                android:text="@string/labelChangeImg"
+                android:layout_width="180dp"
+                android:layout_height="68dp"
+                android:clickable="true"
+                android:fontFamily="@font/chunkfive_ex"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:backgroundTint="@color/soekeep_buttons"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageViewEdit" />
+
+            <TextView
+                android:id="@+id/txtIitemGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="37dp"
+                android:layout_marginTop="17dp"
+                android:layout_marginEnd="233dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelItemGroup"
+                android:textAlignment="textStart"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChangeImg" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txtItemQuantity"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="50dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnChangeImg">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txtEditItemGroupNameDisp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/custom_texteditview"
+                    android:ems="15"
+                    android:fontFamily="@font/chunkfive_ex"
+                    android:inputType="textPersonName"
+                    android:textSize="15sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <TextView
+                android:id="@+id/txtQty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="43dp"
+                android:layout_marginTop="17dp"
+                android:layout_marginEnd="255dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelGrpQuantity"
+                android:textAlignment="textStart"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtItemQuantity" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txtEquipmentName"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="50dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.524"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtItemQuantity">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txtEditQuantityDisp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/custom_texteditview"
+                    android:ems="15"
+                    android:fontFamily="@font/chunkfive_ex"
+                    android:inputType="textPersonName"
+                    android:textSize="15sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <TextView
+                android:id="@+id/txtRemarks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="17dp"
+                android:layout_marginEnd="300dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelRemarks"
+                android:textAlignment="textStart"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtEquipmentName" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/txtItemRemarks"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="50dp"
+                android:hint="Input Item Remarks"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.524"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtEquipmentName">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/txtEditItemRemarksInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:ems="15"
+                    android:fontFamily="@font/chunkfive_ex"
+                    android:inputType="textPersonName"
+                    android:textSize="15sp"
+                    android:background="@drawable/custom_texteditview"
+                    />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/txtItemCondition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="17dp"
+                android:layout_marginEnd="250dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelItemCondition"
+                android:textAlignment="textStart"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtItemRemarks" />
+
+            <Spinner
+                android:id="@+id/spnrEditItemCondition"
+                android:layout_width="350dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="50dp"
+                android:background="@drawable/custom_button"
+                android:entries="@array/ItemCondition"
+                android:fontFamily="@font/chunkfive_ex"
+                android:paddingLeft="8dp"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtItemRemarks" />
+
+            <Button
+                android:id="@+id/btnDeleteItem"
+                android:layout_width="180dp"
+                android:layout_height="68dp"
+                android:layout_marginTop="50dp"
+                android:clickable="true"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelDelete"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:backgroundTint="@color/white"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/spnrEditItemCondition" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/layout1"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnDeleteItem">
+
+                <Button
+                    android:id="@+id/btnEditCancel"
+                    android:layout_width="150dp"
+                    android:layout_height="68dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="180dp"
+                    android:clickable="true"
+                    android:fontFamily="@font/chunkfive_ex"
+                    android:text="@string/cancel"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <Button
+                    android:id="@+id/btnEditSaveDetails"
+                    android:layout_width="150dp"
+                    android:layout_height="68dp"
+                    android:layout_marginStart="180dp"
+                    android:layout_marginEnd="5dp"
+                    android:clickable="true"
+                    android:fontFamily="@font/chunkfive_ex"
+                    android:text="@string/saveDetails"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    app:backgroundTint="@color/soekeep_buttons"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

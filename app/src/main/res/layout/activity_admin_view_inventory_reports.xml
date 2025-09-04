@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminViewInventoryReports"
+    android:background="@color/soekeep_blue" >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="55dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginEnd="60dp"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/labelInventoryReports"
+                android:textAlignment="center"
+                android:textColor="@color/soekeep_headerText"
+                android:textSize="32dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.167"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:layout_width="192dp"
+                android:layout_height="195dp"
+                android:layout_marginStart="90dp"
+                android:layout_marginTop="630dp"
+                android:layout_marginEnd="90dp"
+                android:alpha="0.5"
+                android:src="@drawable/gold_logo"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/btnBorrowedItem"
+                android:layout_width="270dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="70dp"
+                android:background="@drawable/custom_button"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/reportOnBorrowedItems"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+            <Button
+                android:id="@+id/btnDamagedItem"
+                android:layout_width="270dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="70dp"
+                android:background="@drawable/custom_button"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/reportonDamagedItems"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnBorrowedItem" />
+
+            <Button
+                android:id="@+id/btnTransactionTrail"
+                android:layout_width="270dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="70dp"
+                android:background="@drawable/custom_button"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/reportonTransactionTrail"
+                android:textColor="@color/black"
+                android:textSize="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnDamagedItem" />
+
+            <Button
+                android:id="@+id/btnBackInventoryReports"
+                android:layout_width="150dp"
+                android:layout_height="68dp"
+                android:layout_marginTop="28dp"
+                android:clickable="true"
+                android:fontFamily="@font/chunkfive_ex"
+                android:text="@string/back"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                app:backgroundTint="@color/white"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.498"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnTransactionTrail" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
